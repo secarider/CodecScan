@@ -1,3 +1,5 @@
+![CodecScan logo](Carol.png)
+
 # CodecScan
 
 **A lightweight, read-only media collection auditor for Linux.**
