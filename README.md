@@ -1,7 +1,5 @@
 # CodecScan
 
-# CodeScan
-
 **A lightweight, read-only media collection auditor for Linux.**
 
 Originally developed as a standalone companion to [THE_FACTORY](https://github.com/secarider/The_Factory), CodeScan uses FFprobe to inspect video collections without modifying the original media.
